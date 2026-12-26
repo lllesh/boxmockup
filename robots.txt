@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://box-mockup-studio.framer.website/sitemap.xml
